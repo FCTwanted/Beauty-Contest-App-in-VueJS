@@ -1,0 +1,154 @@
+.fade-enter-active,
+.fade-leave-active {
+    transition: opacity 1.25s
+}
+
+.fade-enter,
+.fade-leave-to
+
+    {
+    opacity: 0
+}
+
+body {
+    font-size: 17px;
+    font-family: arial;
+    color:rgb(255, 255, 255)
+}
+
+h1, h2, h3 {
+    text-align: center;
+    padding: 20px;
+}
+
+ul {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    justify-content: center;
+    color:black
+}
+
+li {
+    border: 3px;
+    padding: 30px;
+    border-style: solid;
+    border-radius: 15px;
+    border-color: rgb(170, 0, 0);
+    background-color: rgba(244, 180, 255, 0.5);
+    list-style: none;
+    box-shadow: 0px 0px 25px rgba(255, 255, 255, 0.75);
+}
+
+li:hover {
+    -webkit-transform: scale(1.10);
+    transform: scale(1.10);
+    transition: transform 0.7s;
+}
+
+div {
+    text-align: center;
+}
+
+img {
+    width:200px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.5);
+}
+
+button {
+    background-color: rgb(73, 0, 95);
+    border: none;
+    color: rgba(255, 255, 255, 0.5);
+    padding: 16px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 20px 20px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+  
+button {
+    background-color: rgba(255, 255, 255, 0.5); 
+    color: black; 
+    border: 2px solid rgb(73, 0, 95);
+    border-radius: 15px;
+}
+  
+button:hover {
+    background-color: rgb(73, 0, 95);
+    color: white;
+}
+
+.button2 {
+    background-color: rgb(0, 131, 36);
+    border: none;
+    color: white;
+    padding: 3px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+  
+.button2 {
+    background-color: white; 
+    color: black; 
+    border: 2px solid rgb(0, 131, 50);
+    border-radius: 15px;
+}
+  
+.button2:hover {
+    background-color: rgb(0, 131, 36);
+    color: white;
+}
+
+.button3 {
+    background-color: rgb(190, 0, 0);
+    border: none;
+    color: white;
+    padding: 3px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+  
+.button3 {
+    background-color: white; 
+    color: black; 
+    border: 2px solid rgb(190, 0, 0);
+    border-radius: 15px;
+}
+  
+.button3:hover {
+    background-color: rgb(190, 0, 0);
+    color: white;
+}
+
+body {
+	background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+	height: 100vh;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}

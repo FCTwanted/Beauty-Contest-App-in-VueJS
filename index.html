@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<h1>✨✨Concurso de belleza✨✨</h1>
+<h2>Haz click en el botón para ver qué personas se han presentado.</h2>
+<div id="app">
+</div>
+
+<template id="listado">
+    <div>
+        <button @click="toggleVer()"><b>ver/ocultar</b></button>
+        <h3 v-if="ver">Seleccione una puntuación para cada miembro y envíe el formulario.</h3>
+        <transition name="fade">
+            <ul v-if="ver">
+                <li v-for="(persona,index) in personas" :key="index">
+                    <img :src=persona.foto alt="">
+                    <p><b>Nombre: </b>{{persona.nombre}}</p>
+                    <p><b>Edad: </b>{{persona.edad}}</p>
+                    <p><b>Sexo: </b>{{persona.sexo}}</p>
+                    <p><b>Pais: </b>{{persona.pais}}</p>
+                    <hr>
+                    <componente1></componente1>
+                </li>
+            </ul>
+        </transition>
+        <button type="submit" v-if="ver"><b>Enviar</b></button>
+    </div>
+</template>
+
+<script src="https://cdn.jsdelivr.net/npm/vue@2.5.16/dist/vue.js"></script>
+<script src="practica.js"></script>
+<script src="componente.js"></script>
+<script>
+    new Vue({
+    el: '#app',
+})
+</script>
+
+</html>
